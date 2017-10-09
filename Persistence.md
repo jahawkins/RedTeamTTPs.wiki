@@ -14,8 +14,8 @@ This wiki will provide various methods for maintaining C2 persistence on a syste
 
 
 ## Service DLLs/Exes ##
-** Creating a New Service **
-** Replacing Executable of Existing Service **
+** Creating a New Service **<br>
+** Replacing Executable of Existing Service **<br>
 ** DLL Injection **
 
 ## Adding Local Admin ##
