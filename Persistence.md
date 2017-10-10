@@ -21,8 +21,6 @@ reg add "HKLM\Software\Microsoft\Windows\CurrentVersion\Run" /V Beacon /t REG_SZ
 
 **Using PowerShell with New-ItemProperty:**
 
-New-ItemProperty
-
 ```
 New-ItemProperty -Path "[path to key]" -Name "[name of key]" -Value "[command or path to executable]"
 ```
