@@ -3,12 +3,12 @@ This wiki will provide various methods for maintaining C2 persistence on a syste
 
 ## Registry Keys ##
 ### Fileless: ###
-** Using CLI with Reg.exe **
+**Using CLI with Reg.exe:**
 
 
-** Using PowerShell with Set-ItemProperty **
+**Using PowerShell with Set-ItemProperty**
 
-** Using the GUI **
+**Using the GUI**
 
 ### File-based: ###
 
