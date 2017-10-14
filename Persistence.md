@@ -49,9 +49,25 @@ This technique involves setting the first character of the key name to a null (0
 
 **Creating a New Service:**
 
+Drop the payload to a path such as `C:\Windows\System32\` and execute the following command:
+`sc create [Service Name] binPath= "[C:\Windows\System32\svchst.exe]" DisplayName= "[svchost.exe]" start= auto`
+
 **Replacing Executable of Existing Service:**
 
+Find the location of all auto-starting services:
+
+`wmic service get name,displayname,pathname,starmode | findstr /i "auto"`
+
 **DLL Injection:**
+
+**Unquoted Service Path:**
+
+Similar to DLL injection, this method will load the backdoor rather than the intended service executable by taking advantage of path searching.
+
+Find services registered with an unquoted path:
+
+`wmic service get name,displayname,pathname,starmode | findstr /i "auto" | findstr /i /v """`
+
 
 ## Adding Local Admin ##
 ## Sticky Keys ##
