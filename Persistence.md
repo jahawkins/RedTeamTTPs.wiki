@@ -45,6 +45,8 @@ Some examples are mentioned here but the listing here will not be maintained. A 
 
 This technique involves setting the first character of the key name to a null (0x00) byte, causing standard tools such as RegEdit.exe and RegEdt32.exe to be unable to read the key name or value, though an error message will be presented to the user. Command line or script utilities such as `reg query` and `Get-ItemProperty` do not detect the key at all or display an error message. Other tools such as Sysinternals Autoruns can read the value of the key but does not have the capabilities or removing the key.
 
+https://gist.github.com/brianreitz/feb4e14bd45dd2e4394c225b17df5741#file-psreflect-reghide-ps1
+
 ## Service DLLs/Exes ##
 
 **Creating a New Service:**
