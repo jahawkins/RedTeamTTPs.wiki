@@ -88,7 +88,27 @@ wmic service get name,displayname,pathname,starmode | findstr /i "auto" | findst
 
 
 ## Adding Local Admin ##
+
+```
+net user [username] [password] /add
+```
+
+```
+net localgroup administrators [username] /add
+```
+
 ## Sticky Keys ##
+
+https://blogs.technet.microsoft.com/jonathantrull/2016/10/03/detecting-sticky-key-backdoors/
+
+https://fossbytes.com/sticky-key-feature-and-reset-windows-password-using-cmd/
+
+
+
+```
+reg add "HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Terminal Server" /v fDenyTSConnections /t REG_DWORD /d 0 /f
+```
+
 ## Web Shell ##
 ## Office Macro Template ##
 ## DACLs/Domain Users ##
