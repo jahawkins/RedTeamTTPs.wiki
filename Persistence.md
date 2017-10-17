@@ -53,6 +53,7 @@ This technique involves setting the first character of the key name to a null (0
 
 Example screenshot with Empire:
 
+![](RedTeamTTPs/Screen Shot 2017-10-16 at 9.29.05 PM.png)
 
 
 ## Service DLLs/Exes ##
